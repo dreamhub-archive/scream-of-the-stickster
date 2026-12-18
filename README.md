@@ -21,4 +21,6 @@ https://archive.atomixentertainment.org/scream-of-the-stickster
 
 This one builds its world settings at runtime from a list rather than declaring them, so the source names no author and no hub entry; the usual places to look come back empty.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
