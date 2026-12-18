@@ -1,0 +1,15 @@
+<STYLE>
+body {font: 11pt "Book Antiqua",sans-serif; background: #EEEEEE}
+.pkp {font-style: italic; color: #404040}
+.pks {font-style: italic; font-weight: bold; color: #404040}
+.skp {font-style: italic; color: #400000}
+.who {color: #404040; font-weight:bold}
+.kick {font-style: italic}
+</STYLE>
+
+macro
+	Insert return "Up"
+	Delete return "Down"
+	Space return ".Center"
+	F1 return "Help"
+	Back return "Who"
