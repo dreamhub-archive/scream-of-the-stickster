@@ -17,7 +17,7 @@ The preserved source is unusual: it holds three parallel versions of the same pr
 | **Contents** | 3 source files · 1 map · 8 icon sheets · 20 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/scream-of-the-stickster
+https://atomixentertainment.org/scream-of-the-stickster
 
 This one builds its world settings at runtime from a list rather than declaring them, so the source names no author and no hub entry; the usual places to look come back empty.
 
